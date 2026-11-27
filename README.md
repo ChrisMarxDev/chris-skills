@@ -8,7 +8,9 @@ The collection is public so others can use the workflows too.
 Skills live in [`.skills/`](.skills/). See [the publishing review](SKILLS_REVIEW.md)
 for the global inventory, suggested first batch, and portability work.
 [External skills](external-skills.md) lists skills by others that Christopher has
-vetted and recommends. [Resources](resources.md) collects useful tools, libraries,
+vetted and recommends. [External tools](external-tools.md) records Christopher’s
+recommendations for computer use drivers and automation browsers.
+[Resources](resources.md) collects useful tools, libraries,
 and inspiration for design and development. [AGENTS.md](AGENTS.md) provides Codex
 project instructions.
 
