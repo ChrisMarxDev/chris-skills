@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Capture"
+  short_description: "Keep durable project knowledge with clear provenance"
+  default_prompt: "Use $knowledge-capture to preserve meaningful decisions and surface contradictions while we work."

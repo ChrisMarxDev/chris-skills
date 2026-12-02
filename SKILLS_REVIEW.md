@@ -301,3 +301,23 @@ Christopher requested Benji Taylor’s Stageshow as a resource. Added its articl
 upstream skill and scoped installation example to external-skills.md after
 reviewing upstream SKILL.md 1.1.1 and the framing/craft references. No upstream
 kit, skill body or project-specific assets are copied or installed.
+
+
+## Knowledge Capture — 2026-12-02
+
+Christopher explicitly requested publishing the knowledge-capture workflow and its
+emoji communication markers as a reusable skill in this collection. Newly authored
+`.skills/knowledge-capture/` generalizes the workflow: update authoritative concepts,
+retain meaningful information with provenance and decision status, handle unresolved
+versus superseded contradictions, and verify persistence before reporting a save.
+It preserves `📝 Saved:`, `⚠️ Contradiction:` and `❓` message conventions.
+
+No private project knowledge, conversation transcript, credentials or machine paths
+are included. The skill follows each consuming project's existing formats and
+permissions, does not impose a knowledge schema or standing write policy, and does
+not grant implementation/publication authority. It is not installed into the
+concurrently active project or any global runtime by this publication.
+Validation covers skill frontmatter/scaffold checks, UI metadata and local links;
+reviewed scenarios include no-op acknowledgements, unanswered proposals, explicit
+direction changes, failed writes and secret-bearing inputs. No separate agent
+behavioral evaluation was run.
