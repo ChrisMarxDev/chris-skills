@@ -321,3 +321,20 @@ Validation covers skill frontmatter/scaffold checks, UI metadata and local links
 reviewed scenarios include no-op acknowledgements, unanswered proposals, explicit
 direction changes, failed writes and secret-bearing inputs. No separate agent
 behavioral evaluation was run.
+
+
+## Minimalism — 2026-12-03
+
+Christopher explicitly requested and approved creating and publishing `minimalism`.
+The newly authored `.skills/minimalism/SKILL.md` generalizes the access-broker
+project's small-step scope discipline and his clarification: include only agreed
+features and UI, and discuss even necessary consequences before implementation.
+His event-list example distinguishes displaying events from creating or filtering
+them. Existing agreements remain valid without repeated approval.
+
+No project-specific visual rules, private knowledge, scripts or third-party skill
+bodies are copied. The bundle is a standalone entrypoint with no dependencies.
+Publication does not install it into a project or global runtime. Validation covers
+frontmatter parsing with Ruby YAML, local link checks and diff review. The standard
+skill validator could not run because its Python YAML dependency is unavailable.
+No separate agent behavioral evaluation was performed.
