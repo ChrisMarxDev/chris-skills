@@ -17,6 +17,27 @@ and [the skill collection](.skills/).
 - [Paper Shaders](https://shaders.paper.design/) — A collection of customizable
   shader effects, image filters, and logo animations for web designs, with a React
   package for integration.
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — VoltAgent’s
+  collection of design-system analyses in DESIGN.md files for coding agents.
+- Uncommon website — Design reference selected by Christopher; URL pending.
+- Vercel dashboard project — Dashboard design reference selected by Christopher;
+  URL pending.
+
+### Ratings
+
+Add a row whenever adding a design source. New sources start `Unrated` unless
+Christopher supplies a score. Ratings are Christopher’s personal scores out of 5;
+`Unrated` does not mean a low score.
+
+| Source | Rating |
+|---|---|
+| AI for UI | Unrated |
+| fontzz | Unrated |
+| ASCII Magic | Unrated |
+| Paper Shaders | Unrated |
+| Awesome DESIGN.md | Unrated |
+| Uncommon website | 5/5 |
+| Vercel dashboard project | 5/5 |
 
 ## AI and agent tools
 
