@@ -23,6 +23,14 @@ credentials, agent session history, and machine configuration are outside this p
 - For documentation changes, check links and `git diff --check`. For imported
   scripts, run relevant existing checks without executing live service actions.
 
+## Source ratings
+
+Maintain a small ratings matrix for all curated sources, including design sources,
+external skills, and external tools. Whenever adding a source, add its rating to
+the relevant matrix. New sources start `Unrated` unless Christopher supplies a
+score. Ratings are Christopher’s personal scores out of 5; do not infer scores or
+treat `Unrated` as a low score. Preserve existing ratings when updating sources.
+
 ## Commit and synchronize
 
 Commit your work on the current branch at coherent checkpoints and before task
