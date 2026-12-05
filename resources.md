@@ -19,7 +19,8 @@ and [the skill collection](.skills/).
   package for integration.
 - [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — VoltAgent’s
   collection of design-system analyses in DESIGN.md files for coding agents.
-- Uncommon website — Design reference selected by Christopher; URL pending.
+- The Uncommon Web — Source by Tektonik from Hermes, identified by Christopher;
+  URL pending.
 - Vercel dashboard project — Dashboard design reference selected by Christopher;
   URL pending.
 
@@ -36,7 +37,7 @@ Christopher supplies a score. Ratings are Christopher’s personal scores out of
 | ASCII Magic | Unrated |
 | Paper Shaders | Unrated |
 | Awesome DESIGN.md | Unrated |
-| Uncommon website | 5/5 |
+| The Uncommon Web | 5/5 |
 | Vercel dashboard project | 5/5 |
 
 ## AI and agent tools
