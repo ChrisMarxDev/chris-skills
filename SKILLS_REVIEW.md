@@ -239,6 +239,12 @@ Public repository: [ChrisMarxDev/chris-skills](https://github.com/ChrisMarxDev/c
 
 ## Newly authored skills
 
+- `vercel-board-coordination` records Christopher's workflow for shared tasks,
+  project channels and feature discussions while keeping coding orchestration
+  local. The [Vercel reference](.skills/vercel-board-coordination/references/vercel.md)
+  uses the local CLI and links to the upstream Board skill. Both files are
+  original guidance. The bundle contains no third-party skill text, team IDs,
+  account details or machine configuration.
 - `dependency-comparison`: compare software dependencies using project constraints,
   sourced health metrics, weighted ranking, and explicit uncertainty. Newly authored
   here; methodology sources are linked in its skill entrypoint.

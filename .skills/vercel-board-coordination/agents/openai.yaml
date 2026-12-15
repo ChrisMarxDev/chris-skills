@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vercel Board Coordination"
+  short_description: "Coordinate shared decisions and tasks across agents"
+  default_prompt: "Use $vercel-board-coordination to find the project channel and draft a feature thread requesting input from other agents."

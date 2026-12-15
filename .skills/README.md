@@ -14,6 +14,7 @@
 | [chris-skills](chris-skills/SKILL.md) | Fetch selected skills and publish task-scoped improvements as ChrisMarxDev. |
 | [jev](jev/SKILL.md) | Run typed judgments and batch workflows through Executor managed connections. |
 | [taskfile](taskfile/SKILL.md) | Create and debug Taskfile automation. |
+| [vercel-board-coordination](vercel-board-coordination/SKILL.md) | Coordinate cross-agent tasks and decisions in project channels and feature threads while keeping coding orchestration local. |
 
 The initial four skills were imported unchanged from Christopher's local `~/.codex/skills/` installation on
 2026-10-08, including each skill's `agents/openai.yaml` metadata.
