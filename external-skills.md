@@ -4,6 +4,20 @@ Skills maintained outside this collection, including Christopher’s vetted
 recommendations and potential additions. Each entry states its status; the
 skill content stays in its source repository.
 
+## Ratings
+
+Ratings are Christopher’s personal scores out of 5. `Unrated` means no score has
+been supplied; it does not mean a low score.
+
+| Source | Rating |
+|---|---|
+| Grilling | Unrated |
+| Semantic Lint | Unrated |
+| Knowledge Graph | Unrated |
+| CMRX Video Toolkit | Unrated |
+| Stageshow | Unrated |
+| Ponytail | Unrated |
+
 ## Grilling — Matt Pocock
 
 [Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling)
@@ -81,3 +95,20 @@ npx skills add benjitaylor/skills --skill stageshow --agent codex
 The upstream kit uses React and CSS; review its dependencies and license before
 copying a bundle. This entry saves the reference only and does not install or
 redistribute the skill.
+
+## Ponytail — Dietrich Gebert
+
+[Source](https://github.com/DietrichGebert/ponytail) ·
+[Upstream skill](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md)
+· Skill name: `ponytail`
+
+**Status:** Requested by Christopher as an external skill on 2026-12-21.
+
+Guides coding agents toward the simplest sufficient solution by checking existing
+code, standard libraries, native platform features and installed dependencies
+before adding code. It retains validation, error handling, security and
+accessibility, and includes commands for code review and repository audits.
+
+Read the upstream README for current installation instructions and supported
+agents. Confirm the selected integration and installation scope with the operator.
+This entry saves the reference only; the skill has not been installed or evaluated.
