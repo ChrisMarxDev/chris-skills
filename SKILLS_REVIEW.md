@@ -344,3 +344,19 @@ Publication does not install it into a project or global runtime. Validation cov
 frontmatter parsing with Ruby YAML, local link checks and diff review. The standard
 skill validator could not run because its Python YAML dependency is unavailable.
 No separate agent behavioral evaluation was performed.
+
+## Challenge the premise — 2026-12-21
+
+Added `challenge-the-premise` from Christopher's supplied concept and draft.
+The revision leads with finding the simplest viable approach, retains evidence
+and total-system-cost checks, and adds a stopping condition. It is a standalone
+`SKILL.md` with no supporting resources or third-party skill content.
+
+Two independent agent sessions answered the same five hypothetical engineering
+requests, one with the draft revision and one without it: indexed counts,
+a count projection at high load, email retry ambiguity, importer refactoring,
+and scheduled CSV exports. Both chose appropriate simplifications and preserved
+necessary complexity; this small qualitative test did not demonstrate an
+advantage over the baseline. Final edits only trimmed wording. Structural
+validation, local links, and whitespace were checked. A matching copy is
+installed in Christopher's local Codex skills directory for invocation.

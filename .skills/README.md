@@ -8,6 +8,7 @@
 | [cli-first](cli-first/SKILL.md) | Prefer purpose-built command-line tools. |
 | [core-principles](core-principles/SKILL.md) | Check decisions against project principles. |
 | [minimalism](minimalism/SKILL.md) | Keep features and UI within agreed scope; discuss implied additions before implementation. |
+| [challenge-the-premise](challenge-the-premise/SKILL.md) | Find simpler solutions by questioning implementation assumptions while preserving requirements. |
 | [design-system](design-system/SKILL.md) | Build agent-readable design systems and review screens against them. |
 | [git-sync](git-sync/SKILL.md) | Inactive global placeholder; install the real workflow only into an explicitly chosen repository. |
 | [skill-finder](skill-finder/SKILL.md) | Find skills on skills.sh and install after operator consultation. |
