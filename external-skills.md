@@ -17,6 +17,7 @@ been supplied; it does not mean a low score.
 | CMRX Video Toolkit | Unrated |
 | Stageshow | Unrated |
 | Ponytail | Unrated |
+| Shift Nudge — 16 Design Principles | Unrated |
 
 ## Grilling — Matt Pocock
 
@@ -112,3 +113,19 @@ accessibility, and includes commands for code review and repository audits.
 Read the upstream README for current installation instructions and supported
 agents. Confirm the selected integration and installation scope with the operator.
 This entry saves the reference only; the skill has not been installed or evaluated.
+
+## Shift Nudge — 16 Design Principles
+
+[Source and download](https://shiftnudge.com/skill) · By @mds, founder of Shift Nudge
+
+**Status:** Requested by Christopher as an external skill on 2026-12-21.
+Reviewed the public landing page; the full skill file has not been reviewed.
+
+A design review skill for Claude, Codex and Cursor, based on 16 principles
+including typography, grids, color, hierarchy, restraint and accessibility.
+It guides agents to ask about intent, identify visible design issues, explain
+their effect, recognize strengths and suggest one small experiment.
+
+The source offers the free skill file by email. Obtain it from the official page
+and review it before choosing an agent and installation scope. This entry saves
+the reference only; the skill has not been downloaded, installed or evaluated.
