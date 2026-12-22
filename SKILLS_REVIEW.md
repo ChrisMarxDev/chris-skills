@@ -369,7 +369,7 @@ and implementation guidance. The editor example illustrates concurrent edits
 and saves. Includes Codex display metadata and no third-party skill content,
 project data, scripts or runtime dependencies.
 
-## Rive — 2026-12-22
+## Rive Rigging — 2026-12-22
 
 Newly authored at Christopher’s request from practical Rive authoring and
 runtime experiments. The portable workflow covers composition, independent

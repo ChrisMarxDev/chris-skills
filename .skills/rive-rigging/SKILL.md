@@ -1,9 +1,9 @@
 ---
-name: rive
+name: rive-rigging
 description: Design, build, adapt, and verify dynamic Rive animations, rigged characters, interactive graphics, and runtime-controlled components. Use for Rive authoring, data binding, interchangeable artwork, independent animation layers, or integrating a rig into an app.
 ---
 
-# Rive
+# Rive Rigging
 
 Start with what the user needs to change during playback and what must keep
 running when it changes. Derive the rig from those requirements. Leave the art

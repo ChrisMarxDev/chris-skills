@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rive Rigging"
+  short_description: "Build and test dynamic Rive animations and rigs"
+  default_prompt: "Use $rive-rigging to build a reusable dynamic rig and verify its behavior during playback."

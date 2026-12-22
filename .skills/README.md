@@ -12,7 +12,7 @@
 | [design-system](design-system/SKILL.md) | Build agent-readable design systems and review screens against them. |
 | [git-sync](git-sync/SKILL.md) | Inactive global placeholder; install the real workflow only into an explicitly chosen repository. |
 | [state-machines](state-machines/SKILL.md) | Audit implicit state machines and design explicit workflows for new apps and features. |
-| [rive](rive/SKILL.md) | Build and verify dynamic Rive animations, reusable rigs, and runtime-controlled components. |
+| [rive-rigging](rive-rigging/SKILL.md) | Build and verify dynamic Rive animations, reusable rigs, and runtime-controlled components. |
 | [flow-testing](flow-testing/SKILL.md) | Test complete application journeys with realistic data and real dependencies, and prune redundant tests safely. |
 | [skill-finder](skill-finder/SKILL.md) | Find skills on skills.sh and install after operator consultation. |
 | [chris-skills](chris-skills/SKILL.md) | Fetch selected skills and publish task-scoped improvements as ChrisMarxDev. |
