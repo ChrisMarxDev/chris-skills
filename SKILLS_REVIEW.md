@@ -368,3 +368,12 @@ model future applications. The workflow pairs evidence-based audits with design
 and implementation guidance. The editor example illustrates concurrent edits
 and saves. Includes Codex display metadata and no third-party skill content,
 project data, scripts or runtime dependencies.
+
+## Rive — 2026-12-22
+
+Newly authored at Christopher’s request from practical Rive authoring and
+runtime experiments. The portable workflow covers composition, independent
+state, interchangeable artwork, and live verification. It leaves rig structure
+and motion choices to each project. Includes Codex metadata and a CLI reference.
+No project assets, character definitions, private paths, or third-party skill
+content are included.
