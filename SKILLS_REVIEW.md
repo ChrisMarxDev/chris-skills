@@ -377,3 +377,19 @@ state, interchangeable artwork, and live verification. It leaves rig structure
 and motion choices to each project. Includes Codex metadata and a CLI reference.
 No project assets, character definitions, private paths, or third-party skill
 content are included.
+
+## Flow testing — 2026-12-22
+
+Newly authored for Christopher’s preference for real application journeys,
+realistic fixtures and selective unit coverage. Adds explicit checks for
+independent expectations, durable outcomes and safe removal of redundant tests.
+The readings below informed the tradeoffs. No third-party skill content or
+project fixtures are bundled. The skill is standalone with Codex UI metadata.
+
+| Reading | Rating |
+|---|---|
+| [Kent C. Dodds on integration testing](https://kentcdodds.com/blog/write-tests) | Unrated |
+| [Simon Willison on agent exploration](https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/) | Unrated |
+| [Matteo Vaccari on tests as data](https://martinfowler.com/articles/tests-as-data.html) | Unrated |
+| [Mike Wacker on end-to-end test costs](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) | Unrated |
+| [Google on avoiding mocks](https://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html) | Unrated |
