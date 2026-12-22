@@ -1,0 +1,4 @@
+interface:
+  display_name: "State Machines"
+  short_description: "Find hidden state machines and model new app workflows"
+  default_prompt: "Use $state-machines to trace this feature’s states, transitions, and failure paths before implementing it."

@@ -360,3 +360,11 @@ necessary complexity; this small qualitative test did not demonstrate an
 advantage over the baseline. Final edits only trimmed wording. Structural
 validation, local links, and whitespace were checked. A matching copy is
 installed in Christopher's local Codex skills directory for invocation.
+
+## State machines — 2026-12-22
+
+Newly authored from Christopher's request to find implicit state machines and
+model future applications. The workflow pairs evidence-based audits with design
+and implementation guidance. The editor example illustrates concurrent edits
+and saves. Includes Codex display metadata and no third-party skill content,
+project data, scripts or runtime dependencies.

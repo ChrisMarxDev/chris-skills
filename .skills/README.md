@@ -11,6 +11,7 @@
 | [challenge-the-premise](challenge-the-premise/SKILL.md) | Find simpler solutions by questioning implementation assumptions while preserving requirements. |
 | [design-system](design-system/SKILL.md) | Build agent-readable design systems and review screens against them. |
 | [git-sync](git-sync/SKILL.md) | Inactive global placeholder; install the real workflow only into an explicitly chosen repository. |
+| [state-machines](state-machines/SKILL.md) | Audit implicit state machines and design explicit workflows for new apps and features. |
 | [skill-finder](skill-finder/SKILL.md) | Find skills on skills.sh and install after operator consultation. |
 | [chris-skills](chris-skills/SKILL.md) | Fetch selected skills and publish task-scoped improvements as ChrisMarxDev. |
 | [jev](jev/SKILL.md) | Run typed judgments and batch workflows through Executor managed connections. |
