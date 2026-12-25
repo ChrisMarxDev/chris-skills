@@ -30,6 +30,16 @@ If the UI cannot reliably trigger the fault, keep a browser purchase test and ex
 
 ## Keep the tests that earn their cost
 
+For a suite-wide cleanup, record local duration, time to required CI completion
+and failure rates over a stated window. Inspect past failures and fixes for
+tests that caught real regressions. Repeat comparable runs on the same revision
+to investigate flakes. Separate infrastructure failures from inconsistent
+assertions. A test with no recent failures may still protect a rare event.
+
+Classify candidates as keep, trim or remove. After each batch, compare the
+same workload and check whether CI's slowest dependency chain actually changed.
+If setup dominates, report that constraint before cutting more coverage.
+
 - Keep focused tests for dense business rules, parsers, rounding, authorization matrices, algorithms and invariants with many combinations. Use tables or property tests when appropriate. Keep integration coverage for wiring and enforcement.
 - Flag tests that merely mirror private methods, assert mock call order without a contractual reason, duplicate the same outcome, or break on harmless refactors.
 - When pruning is requested, map each candidate to the behavior and failure it detects. Demonstrate that the replacement fails on the original bug or a safe, reversible local fault and passes on correct code. Preserve unique cases and unproven candidates. Remove redundant tests in reviewable batches and run the affected suite. Never weaken expected results to make generated code pass.

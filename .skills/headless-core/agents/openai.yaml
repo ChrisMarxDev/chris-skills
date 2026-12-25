@@ -1,0 +1,4 @@
+interface:
+  display_name: "Headless Core"
+  short_description: "Share application behavior across UI, CLI and workers"
+  default_prompt: "Use $headless-core to trace one feature and design a shared operation for UI and CLI."

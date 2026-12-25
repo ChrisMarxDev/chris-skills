@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Pruning"
+  short_description: "Audit redundant code and verify hidden dependencies"
+  default_prompt: "Use $code-pruning to identify removable code and challenge each finding."

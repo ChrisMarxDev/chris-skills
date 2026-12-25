@@ -393,3 +393,34 @@ project fixtures are bundled. The skill is standalone with Codex UI metadata.
 | [Matteo Vaccari on tests as data](https://martinfowler.com/articles/tests-as-data.html) | Unrated |
 | [Mike Wacker on end-to-end test costs](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) | Unrated |
 | [Google on avoiding mocks](https://testing.googleblog.com/2024/02/increase-test-fidelity-by-avoiding-mocks.html) | Unrated |
+
+## Cross-project workflows — 2026-12-25
+
+Reviewed the 12-post thread and sampled prior conversations across nine projects.
+The new skills are independently written. Only general procedures are included.
+No session records, machine settings or third-party skill files are bundled.
+
+| Source | Rating |
+|---|---|
+| [Theo’s codebase improvement prompts](https://x.com/theo/status/2136193752117252340) · [Thread reader](https://twitter-thread.com/t/2136193752117252340) | Unrated |
+
+| Thread topic | Collection entry |
+|---|---|
+| History coverage, compute limits and tool waits | [agent-friction](.skills/agent-friction/SKILL.md) |
+| Runtime profiling and provider costs | [performance-hunt](.skills/performance-hunt/SKILL.md) |
+| Recurring agent mistakes | [history-to-evals](.skills/history-to-evals/SKILL.md) |
+| Unnecessary code and hidden dependencies | [code-pruning](.skills/code-pruning/SKILL.md) |
+| Issue and pull request cleanup | [backlog-triage](.skills/backlog-triage/SKILL.md) |
+| Test value, flakes and timing | Expanded [flow-testing](.skills/flow-testing/SKILL.md) |
+| Pipeline speed and monthly spend | [ci-efficiency](.skills/ci-efficiency/SKILL.md) |
+
+The adaptations leave provider choice, concurrency, publishing and merge authority
+to the project. Retention review covers evidence gaps without configuring machines.
+Speedup targets remain hypotheses. Prior work comparing skill variants also
+informed the baseline and counterexample guidance in history-to-evals.
+
+Three additional workflows come from prior project requests. Repeated launch
+and demo handoffs informed [local-preview](.skills/local-preview/SKILL.md).
+Requests to share behavior across interfaces informed
+[headless-core](.skills/headless-core/SKILL.md). Delayed decisions and control
+over external actions informed [approval-gates](.skills/approval-gates/SKILL.md).

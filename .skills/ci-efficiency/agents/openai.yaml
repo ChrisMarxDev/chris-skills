@@ -1,0 +1,4 @@
+interface:
+  display_name: "CI Efficiency"
+  short_description: "Reduce CI critical path time and runner spend"
+  default_prompt: "Use $ci-efficiency to rank ways to speed up required checks and estimate monthly cost."

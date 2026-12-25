@@ -1,0 +1,4 @@
+interface:
+  display_name: "Approval Gates"
+  short_description: "Enforce human approval for asynchronous actions"
+  default_prompt: "Use $approval-gates to design an approval flow that survives retries and restarts."

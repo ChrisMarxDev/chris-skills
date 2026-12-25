@@ -7,6 +7,12 @@ The collection is public so others can use the workflows too.
 
 Skills live in [`.skills/`](.skills/). See [the publishing review](SKILLS_REVIEW.md)
 for the global inventory, suggested first batch, and portability work.
+
+Browse the [skill index](.skills/README.md) for individual workflows.
+To find improvements across projects, start with [agent friction](.skills/agent-friction/SKILL.md)
+for time lost to tools or [history to evals](.skills/history-to-evals/SKILL.md)
+for repeated mistakes.
+
 [External skills](external-skills.md) lists skills by others that Christopher has
 vetted and recommends. [External tools](external-tools.md) records Christopher’s
 recommendations for computer use drivers and automation browsers.

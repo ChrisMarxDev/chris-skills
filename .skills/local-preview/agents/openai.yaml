@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Preview"
+  short_description: "Start the right checkout and verify a usable local demo"
+  default_prompt: "Use $local-preview to start this project locally and give me a verified URL."

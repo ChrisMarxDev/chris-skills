@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backlog Triage"
+  short_description: "Review open issues and pull requests against current code"
+  default_prompt: "Use $backlog-triage to prepare a reviewable cleanup of our open issues and PRs."

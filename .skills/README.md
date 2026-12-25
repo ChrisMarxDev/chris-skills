@@ -2,6 +2,15 @@
 
 | Skill | Purpose |
 |---|---|
+| [agent-friction](agent-friction/SKILL.md) | Measure agent wait time and compute bottlenecks. |
+| [history-to-evals](history-to-evals/SKILL.md) | Turn recurring agent mistakes into replayable evaluations. |
+| [performance-hunt](performance-hunt/SKILL.md) | Measure runtime bottlenecks and operating costs. |
+| [code-pruning](code-pruning/SKILL.md) | Audit redundant code and verify hidden dependencies. |
+| [backlog-triage](backlog-triage/SKILL.md) | Review open issues and pull requests against current code. |
+| [ci-efficiency](ci-efficiency/SKILL.md) | Reduce CI critical path time and runner spend. |
+| [local-preview](local-preview/SKILL.md) | Start the right checkout and verify a usable local demo. |
+| [headless-core](headless-core/SKILL.md) | Share application behavior across UI, CLI and workers. |
+| [approval-gates](approval-gates/SKILL.md) | Enforce human approval for asynchronous actions. |
 | [knowledge-capture](knowledge-capture/SKILL.md) | Preserve meaningful project knowledge with provenance, contradiction handling and clear communication markers. |
 | [bruno](bruno/SKILL.md) | Create and run API collections, assertions, and request chains in Bruno. |
 | [bottleneck](bottleneck/SKILL.md) | Interview to identify the most important constraint on progress. |
