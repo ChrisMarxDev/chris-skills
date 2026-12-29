@@ -424,3 +424,15 @@ and demo handoffs informed [local-preview](.skills/local-preview/SKILL.md).
 Requests to share behavior across interfaces informed
 [headless-core](.skills/headless-core/SKILL.md). Delayed decisions and control
 over external actions informed [approval-gates](.skills/approval-gates/SKILL.md).
+
+## Pi Roam project tools — 2026-12-29
+
+[pi-roam](.skills/pi-roam/SKILL.md) is newly authored at Christopher's request to
+keep project-specific tools in each project and use them from Pi Roam. It links to
+the upstream documentation instead of copying it. Layout, code sharing and install
+behavior were tested with a scaffolded plugin on an isolated Pi Roam 1.12.0.
+Building a real project tool with the skill is still pending.
+
+| Source | Rating |
+|---|---|
+| [Pi Roam documentation](https://github.com/earendil-works/pi/tree/main/apps/roam/docs) | Unrated |

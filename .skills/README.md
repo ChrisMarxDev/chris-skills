@@ -36,6 +36,7 @@ has been given yet.
 | [ci-efficiency](ci-efficiency/SKILL.md) | Reduce CI critical path time and runner spend. | Unrated |
 | [local-preview](local-preview/SKILL.md) | Start the right checkout and verify a usable local demo. | Unrated |
 | [headless-core](headless-core/SKILL.md) | Share application behavior across UI, CLI and workers. | Unrated |
+| [pi-roam](pi-roam/SKILL.md) | Build project tools that people and agents share in Pi Roam. | Unrated |
 | [approval-gates](approval-gates/SKILL.md) | Enforce human approval for asynchronous actions. | Unrated |
 | [flow-testing](flow-testing/SKILL.md) | Only the new suite cleanup and timing guidance is experimental. | Unrated |
 
