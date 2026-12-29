@@ -21,15 +21,15 @@ tool in the repository of the project it serves.
 The two systems are incompatible. If a page or example mentions `ExtensionAPI`
 or a TUI, it is the wrong one. The commands are `pi-roam` and `pi`.
 
-## Read the matching docs first
+## Read the current docs first
+
+Assume the newest Pi Roam release. Do not add support or workarounds for older
+versions; if the person's Pi Roam is behind, ask them to update it.
 
 Pi Roam changes quickly, so take API details from its docs instead of memory.
-Use the version the person runs:
-
-1. Inside Pi Roam: `pi__docs__tools__list({})`, then `pi__docs__tools__read`.
-2. Otherwise the `docs/` folder of the installed `@earendil-works/pi-roam`
-   package. The macOS app carries it under `Contents/Resources/runtime`.
-3. Otherwise GitHub, with `main` replaced by the version's tag (`v1.12.0`).
+Inside Pi Roam, use `pi__docs__tools__list({})`, then `pi__docs__tools__read`.
+Elsewhere, use the links below. They follow `main`, which can be ahead of the
+release; if something is missing from the installed package, check its `docs/` folder.
 
 | Need | Doc |
 |---|---|
@@ -87,8 +87,8 @@ Read [project layout](references/project-layout.md) before creating files. It
 covers the folder structure, sharing code with the project, and traps confirmed by
 testing. The default is a self-contained `pi-roam/` folder at the project root.
 
-1. Check the versions: the running Pi Roam, and that npm has that version of
-   `@earendil-works/pi-roam`. Suggest an update if it does not.
+1. Confirm Pi Roam is current: compare the running version with
+   `npm view @earendil-works/pi-roam version`.
 2. Agree on the plugin name, `<owner>.<tool>`. Reuse the owner's existing prefix.
    Prefer single words; names under `pi.` and `earendil.` are reserved.
 3. Scaffold with `pi-roam plugin new`. It also adds the plugin to a running Pi, so

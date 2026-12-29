@@ -1,7 +1,7 @@
 # Pi Roam plugins inside a project
 
 Tested with Pi Roam 1.12.0 on macOS on 2026-12-29, using a scaffolded plugin.
-Recheck these behaviors on later versions.
+Recheck these behaviors when a newer release behaves differently.
 
 ## Default: a self-contained folder
 
@@ -29,7 +29,8 @@ pi-roam plugin install .
 
 Pi Roam asks for confirmation, then watches the folder. Later edits take effect on
 Apply. After pulling a changed `package.json`, run `npm install` before Apply.
-If `pi-roam` is not on the PATH, use **Add plugin** on the Plugins page and enter
+The scaffold's `package.json` states the Node version it needs; the desktop app
+includes a suitable one. If `pi-roam` is not on the PATH, use **Add plugin** on the Plugins page and enter
 the folder's full path.
 
 ## Sharing code with the project
@@ -94,11 +95,3 @@ pi-roam stop --dir /tmp/roam-dev
 
 Read the output of Apply. It can end with `applied` even when a plugin failed to
 build.
-
-## Version traps
-
-- The scaffold pins the exact version of the Pi that made it. Desktop app 1.10.0
-  predates the first usable npm release, 1.11.0, so its scaffold cannot install.
-  Update the app, or scaffold with a published version.
-- The 1.12.0 scaffold declares Node 26.15.1 or later. The desktop app includes a
-  suitable Node.
