@@ -1,6 +1,6 @@
 ---
 name: core-principles
-description: Use a project's core principles file as a decision gate. Use when a repo has CORE_PRINCIPLES.md, PRINCIPLES.md, a seed/product principles file, or an equivalent project constitution, and Codex is planning, implementing, reviewing, or discussing changes that may affect product direction, architecture, UX, data ownership, security boundaries, workflow, scope, or non-goals.
+description: Use a project's core principles file as a decision gate. Use when a repo has CORE_PRINCIPLES.md, PRINCIPLES.md, a seed/product principles file, or an equivalent project constitution, and the agent is planning, implementing, reviewing, or discussing changes that may affect product direction, architecture, UX, data ownership, security boundaries, workflow, scope, or non-goals.
 ---
 
 # Core Principles

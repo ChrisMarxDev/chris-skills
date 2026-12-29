@@ -1,5 +1,6 @@
 ---
 name: git-sync
+disable-model-invocation: true
 description: Inactive placeholder for installing an opt-in Git Sync workflow into a specific repository. Do not use this global entry to commit, rebase, or push.
 ---
 

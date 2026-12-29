@@ -42,7 +42,9 @@ has been given yet.
 ## Collection notes
 
 The initial four skills were imported unchanged from Christopher's local `~/.codex/skills/` installation on
-2026-10-08, including each skill's `agents/openai.yaml` metadata.
+2026-10-08, including each skill's `agents/openai.yaml` metadata. On 2026-12-29,
+`bottleneck`, `core-principles` and `taskfile` were edited locally for Claude Code
+compatibility and Taskfile accuracy.
 
 `git-sync` was adapted from the local `github-rebase-sync` skill as an opt-in repository template. Its global entry is inactive; the real
 workflow lives in `git-sync/references/repository-skill.md`.

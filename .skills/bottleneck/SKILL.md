@@ -1,6 +1,7 @@
 ---
 name: bottleneck
-description: Interview the user to identify the single highest-leverage issue preventing meaningful progress toward a project's goal, before choosing work. Use only when explicitly invoked as `$bottleneck` for a top-level strategic reset, next-step planning, feature-prioritization, release readiness, growth, onboarding, validation, or when deciding whether data collection is more valuable than building. Do not conclude or write `BOTTLENECK.md` until the interview has established the goal, reality, and competing interventions; then present and record the diagnosis without implementing or delegating the resulting work.
+disable-model-invocation: true
+description: Interview the user to identify the single highest-leverage issue preventing meaningful progress toward a project's goal, before choosing work. Use only when explicitly invoked by name (`/bottleneck` in Claude Code, `$bottleneck` in Codex) for a top-level strategic reset, next-step planning, feature-prioritization, release readiness, growth, onboarding, validation, or when deciding whether data collection is more valuable than building. Do not conclude or write `BOTTLENECK.md` until the interview has established the goal, reality, and competing interventions; then present and record the diagnosis without implementing or delegating the resulting work.
 ---
 
 # Bottleneck

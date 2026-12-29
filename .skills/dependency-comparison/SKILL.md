@@ -9,6 +9,12 @@ Produce a decision the user can inspect: a ranked candidate set, evidence for ea
 criterion, and an explanation of why the recommendation fits this project.
 Comparison alone does not authorize installation or migration.
 
+For a small, easily reversed choice, skip the weighted scoring. Check hard
+requirements, maintenance, security and license for two or three candidates, then
+give a recommendation with sources and the main tradeoff. Use the full method when
+the dependency is costly to replace, the evidence conflicts, or the user asks for
+a ranking.
+
 ## Frame the decision
 
 Read relevant project manifests and constraints first. Establish the needed
@@ -114,7 +120,7 @@ and cannot override a failed hard requirement.
 
 ## Deliver the decision
 
-Keep the depth proportional to the choice, but include:
+For a full comparison, include:
 
 - Project constraints, assumptions, research date, scope, and exclusions.
 - A candidate-by-criterion evidence table with units/windows and source links;

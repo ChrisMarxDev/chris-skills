@@ -74,7 +74,9 @@ report source URL/path, source revision when available, names, and scope. Explai
 any runtime reload requirement without assuming installation implies activation.
 
 `git-sync` is a special opt-in template: a global installation must keep its
-inactive placeholder and `allow_implicit_invocation: false` metadata. Only when
+inactive placeholder and its manual-only settings: `disable-model-invocation: true`
+in `SKILL.md` for Claude Code and `allow_implicit_invocation: false` in
+`agents/openai.yaml` for Codex. Only when
 explicitly asked to install its active workflow into a particular repository,
 copy `.skills/git-sync/references/repository-skill.md` to that repository's
 `.agents/skills/git-sync/SKILL.md`, with the companion `repository-openai.yaml`
@@ -123,7 +125,8 @@ Check repository write access before attempting publication.
    review, and update the collection index when adding or changing a skill's purpose.
 4. Validate the skill's frontmatter, bundled links, and relevant existing script
    checks without live service actions. Run `git diff --check` and inspect the full
-   staged diff. Follow the collection's `.skills/git-sync/SKILL.md`: commit only
+   staged diff. Follow the collection's
+   `.skills/git-sync/references/repository-skill.md`: commit only
    task-owned changes on its current branch, pull with rebase, push normally, and
    fetch again to verify parity. Respect branch protection and report a blocked
    push without force-pushing or claiming publication succeeded.

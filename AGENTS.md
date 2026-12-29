@@ -45,8 +45,5 @@ work in local commits and report the missing remote.
 Always ask Christopher in chat and wait for explicit permission before starting
 computer/browser UI automation, including read-only inventories, accessibility
 inspection and screenshots. Task authorization does not imply computer-use
-permission. Read the installed `computer-use-permission` skill before considering
-UI tools, including as a fallback after CLI/API failure. On Christopher's current
-machine it is located at
-`/Users/christophermarx/.codex/skills/computer-use-permission/SKILL.md`.
-If unavailable in a cloud environment, the permission rule above still applies.
+permission. This also applies to UI tools used as a fallback after CLI/API failure
+and in cloud environments.

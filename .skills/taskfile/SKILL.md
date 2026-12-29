@@ -20,7 +20,7 @@ task <name>             # Run a specific task
 task ns:task            # Run a namespaced task from an include
 
 task -l                 # List public tasks
-task -a                 # List all tasks including internal ones
+task -a                 # Also list tasks without a desc (internal tasks stay hidden)
 task --summary <name>   # Show task details
 
 task --dry              # Preview commands without executing
@@ -56,7 +56,7 @@ tasks:
 
   build:
     desc: Build the project
-    deps: [clean, generate]
+    deps: [generate]
     cmds:
       - go build -o bin/app
     sources:
@@ -70,7 +70,7 @@ tasks:
 | Property | Purpose |
 |----------|---------|
 | `cmds` / `cmd` | Commands to run |
-| `deps` | Tasks to run first |
+| `deps` | Tasks to run first, in parallel with each other |
 | `desc` | Short description for discovery |
 | `summary` | Longer help text |
 | `dir` | Working directory |
@@ -138,7 +138,8 @@ tasks:
 2. Use `includes` to keep large repos understandable.
 3. Use `sources` and `generates` to avoid rerunning expensive work.
 4. Mark helper tasks `internal: true`.
-5. Prefer `deps` over manually chaining other tasks.
+5. Use `deps` for independent prerequisites, which run in parallel. When order
+   matters, call tasks in sequence with `- task: <name>` under `cmds`.
 6. Use `summary` for tasks that need operational context.
 
 ## Debugging
