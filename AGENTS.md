@@ -37,6 +37,12 @@ covers the topic. An interesting link, tool or article belongs in `resources.md`
 `external-tools.md` or `external-skills.md`; it is not a reason to write a skill.
 When you decide against a skill, say so briefly and why.
 
+Review the collection regularly and look for ways to make it smaller. Skills tend
+to add clutter; they earn their place as short nudges that keep subagents and
+methods clean and fast. For each one, ask whether it was used, whether an agent
+would do worse without it, and whether it can be merged or shortened. Propose
+merges and removals to Christopher before making them.
+
 ## Source ratings
 
 Maintain a small ratings matrix for all curated sources, including design sources,
