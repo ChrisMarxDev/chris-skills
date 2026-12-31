@@ -1,5 +1,6 @@
 ---
 name: jev
+disable-model-invocation: true
 description: Use Jev through executor.sh for typed classification, scoring, routing, and resumable batch judgments. Use when invoking Jev or building a workflow around its decisions; discover Executor tools and connected accounts instead of using local API keys.
 ---
 

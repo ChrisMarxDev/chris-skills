@@ -1,5 +1,6 @@
 ---
 name: state-machines
+disable-model-invocation: true
 description: Find implicit state machines in existing apps and model behavior when designing or building new apps and stateful features. Use for workflow audits, explicit transitions, conflicting flags, stale async results, retries, and recovery across UI and backend code. Skip purely visual, copy, and stateless changes.
 ---
 

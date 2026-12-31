@@ -2,3 +2,6 @@ interface:
   display_name: "Pi Roam"
   short_description: "Build project tools people and agents share"
   default_prompt: "Use $pi-roam to add a tool to this project that people and agents can use together in Pi Roam."
+
+policy:
+  allow_implicit_invocation: false

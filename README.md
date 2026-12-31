@@ -19,8 +19,8 @@ recommendations for computer use drivers and automation browsers.
 and inspiration for design and development. [AGENTS.md](AGENTS.md) provides Codex
 project instructions.
 
-The first four skills are imported: `bottleneck`, `cli-first`, `core-principles`,
-and `taskfile`. `git-sync` is an inactive global placeholder with an opt-in repository template
+Each skill is a specialized input called by name, such as `$taskfile`. The first
+imports were `bottleneck`, `core-principles` and `taskfile`. `git-sync` is an inactive global placeholder with an opt-in repository template
 for current-branch commit, rebase, and push. `skill-finder` discovers skills
 on skills.sh with operator consultation; `chris-skills` installs selected skills
 from this collection and publishes reusable skill improvements when authenticated

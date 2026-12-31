@@ -1,11 +1,13 @@
 # Skill collection
 
+Skills here run only when called by name: `$taskfile` in Codex, `/taskfile` in
+Claude Code. Agents do not load them on their own.
+
 | Skill | Purpose |
 |---|---|
 | [knowledge-capture](knowledge-capture/SKILL.md) | Preserve meaningful project knowledge with provenance, contradiction handling and clear communication markers. |
 | [bruno](bruno/SKILL.md) | Create and run API collections, assertions, and request chains in Bruno. |
 | [bottleneck](bottleneck/SKILL.md) | Interview to identify the most important constraint on progress. |
-| [cli-first](cli-first/SKILL.md) | Prefer purpose-built command-line tools. |
 | [core-principles](core-principles/SKILL.md) | Check decisions against project principles. |
 | [minimalism](minimalism/SKILL.md) | Keep features and UI within agreed scope; discuss implied additions before implementation. |
 | [challenge-the-premise](challenge-the-premise/SKILL.md) | Find simpler solutions by questioning implementation assumptions while preserving requirements. |
@@ -32,10 +34,7 @@ has been given yet.
 | [history-to-evals](history-to-evals/SKILL.md) | Turn recurring agent mistakes into replayable evaluations. | Unrated |
 | [performance-hunt](performance-hunt/SKILL.md) | Measure runtime bottlenecks and operating costs. | Unrated |
 | [code-pruning](code-pruning/SKILL.md) | Audit redundant code and verify hidden dependencies. | Unrated |
-| [backlog-triage](backlog-triage/SKILL.md) | Review open issues and pull requests against current code. | Unrated |
 | [ci-efficiency](ci-efficiency/SKILL.md) | Reduce CI critical path time and runner spend. | Unrated |
-| [local-preview](local-preview/SKILL.md) | Start the right checkout and verify a usable local demo. | Unrated |
-| [headless-core](headless-core/SKILL.md) | Share application behavior across UI, CLI and workers. | Unrated |
 | [pi-roam](pi-roam/SKILL.md) | Build project tools that people and agents share in Pi Roam. | Unrated |
 | [approval-gates](approval-gates/SKILL.md) | Enforce human approval for asynchronous actions. | Unrated |
 | [flow-testing](flow-testing/SKILL.md) | Only the new suite cleanup and timing guidance is experimental. | Unrated |

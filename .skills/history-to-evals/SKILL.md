@@ -1,5 +1,6 @@
 ---
 name: history-to-evals
+disable-model-invocation: true
 description: Build regression evaluations from recurring agent failures, or compare prompts, tools and skills against past tasks.
 ---
 

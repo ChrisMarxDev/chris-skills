@@ -1,3 +1,7 @@
-"display_name": "Taskfile"
-"short_description": "Create and debug Taskfile.dev automation and task CLI workflows."
-"default_prompt": "Use $taskfile when editing Taskfile.yml files or debugging task runner behavior."
+interface:
+  display_name: "Taskfile"
+  short_description: "Create and debug Taskfile.dev automation and task CLI workflows."
+  default_prompt: "Use $taskfile when editing Taskfile.yml files or debugging task runner behavior."
+
+policy:
+  allow_implicit_invocation: false

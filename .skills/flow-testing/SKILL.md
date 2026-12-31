@@ -1,5 +1,6 @@
 ---
 name: flow-testing
+disable-model-invocation: true
 description: Design, write, or audit application tests with an emphasis on complete user journeys, realistic data, and real dependencies. Use when planning end-to-end or integration coverage, reproducing workflow bugs, replacing internal mocks, or pruning low-value unit tests. Skip unrelated edits.
 ---
 

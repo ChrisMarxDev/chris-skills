@@ -1,5 +1,6 @@
 ---
 name: taskfile
+disable-model-invocation: true
 description: Use when creating, editing, running, or debugging Taskfile.dev automation and `task` CLI workflows.
 ---
 

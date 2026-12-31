@@ -1,5 +1,6 @@
 ---
 name: knowledge-capture
+disable-model-invocation: true
 description: Preserve meaningful requirements, decisions and research in a project's existing knowledge base with provenance, contradiction handling and clear communication markers. Use when asked to retain project knowledge, or during work where ongoing capture is already authorized. Not a transcript logger or permission to change project rules.
 ---
 

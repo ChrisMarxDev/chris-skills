@@ -1,5 +1,6 @@
 ---
 name: performance-hunt
+disable-model-invocation: true
 description: Profile application runtime or infrastructure spend and verify targeted optimizations for latency, throughput or cost.
 ---
 

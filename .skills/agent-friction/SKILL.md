@@ -1,5 +1,6 @@
 ---
 name: agent-friction
+disable-model-invocation: true
 description: Audit slow agent sessions, tool latency, local resource contention or gaps in history coverage. Use for developer workflow performance and retention reviews.
 ---
 

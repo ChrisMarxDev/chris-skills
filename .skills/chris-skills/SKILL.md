@@ -1,5 +1,6 @@
 ---
 name: chris-skills
+disable-model-invocation: true
 description: Fetch and install Christopher's reusable skills and vetted recommendations from ChrisMarxDev/chris-skills. Use when setting up an agent or creating, improving, or publishing reusable skills; contribute task-scoped skill updates back to the central collection when authenticated as ChrisMarxDev.
 ---
 

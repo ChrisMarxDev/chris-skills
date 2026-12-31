@@ -1,5 +1,6 @@
 ---
 name: code-pruning
+disable-model-invocation: true
 description: Audit unnecessary code, generated clutter, redundant abstractions and obsolete compatibility paths before removal.
 ---
 

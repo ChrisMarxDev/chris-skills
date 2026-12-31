@@ -1,5 +1,6 @@
 ---
 name: skill-finder
+disable-model-invocation: true
 description: Find relevant agent skills on skills.sh when the operator asks for a skill or a task would benefit from reusable specialist guidance. Review candidates, consult the operator about the exact skill and installation scope, then install the approved selection.
 ---
 

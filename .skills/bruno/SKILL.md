@@ -1,5 +1,6 @@
 ---
 name: bruno
+disable-model-invocation: true
 description: Create, update, and run Bruno API collections, environments, assertions, and request chains. Use when asked to test endpoints with Bruno or maintain Bruno coverage for an API change; support existing .bru collections and OpenCollection YAML.
 ---
 

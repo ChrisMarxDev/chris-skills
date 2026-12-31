@@ -2,3 +2,6 @@ interface:
   display_name: "Chris Skills"
   short_description: "Fetch skills and publish Christopher’s improvements"
   default_prompt: "Use $chris-skills to fetch relevant skills or publish my reusable skill updates after verifying my GitHub account."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,5 +1,6 @@
 ---
 name: challenge-the-premise
+disable-model-invocation: true
 description: Find the simplest solution that meets the requirements. Use when asked to challenge assumptions, find a more elegant approach, or review for overengineering, and when a fix or workaround creates more work.
 ---
 

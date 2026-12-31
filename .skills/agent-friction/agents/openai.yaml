@@ -2,3 +2,6 @@ interface:
   display_name: "Agent Friction"
   short_description: "Measure agent wait time and compute bottlenecks"
   default_prompt: "Use $agent-friction to find where our development sessions lose time and rank fixes."
+
+policy:
+  allow_implicit_invocation: false

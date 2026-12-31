@@ -1,0 +1,7 @@
+interface:
+  display_name: "Challenge the Premise"
+  short_description: "Find the simplest solution that meets the requirements"
+  default_prompt: "Use $challenge-the-premise to find a simpler way to get this outcome."
+
+policy:
+  allow_implicit_invocation: false

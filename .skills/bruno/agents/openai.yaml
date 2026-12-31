@@ -2,3 +2,6 @@ interface:
   display_name: "Bruno"
   short_description: "Create and run portable Bruno API tests"
   default_prompt: "Use $bruno to create or update API requests and assertions, then verify them in the intended test environment."
+
+policy:
+  allow_implicit_invocation: false

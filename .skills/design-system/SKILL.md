@@ -1,5 +1,6 @@
 ---
 name: design-system
+disable-model-invocation: true
 description: Build, document, or evolve a product design system that agents can follow, from primitives and semantic tokens to components, blocks, and product rules. Use when establishing reusable UI decisions or reviewing a screen against that system; not for isolated styling edits with no system work.
 ---
 

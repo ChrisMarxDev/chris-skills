@@ -1,5 +1,6 @@
 ---
 name: vercel-board-coordination
+disable-model-invocation: true
 description: Use Vercel Board for cross-agent communication, shared tasks, project updates, handoffs, and features that need input from multiple people or agents. Keep ordinary coding and subagent orchestration local.
 ---
 

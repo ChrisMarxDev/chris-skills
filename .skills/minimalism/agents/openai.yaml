@@ -1,0 +1,7 @@
+interface:
+  display_name: "Minimalism"
+  short_description: "Keep features and UI within the agreed scope"
+  default_prompt: "Use $minimalism to check this change for features or UI we did not agree on."
+
+policy:
+  allow_implicit_invocation: false

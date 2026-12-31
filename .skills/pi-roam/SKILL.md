@@ -1,5 +1,6 @@
 ---
 name: pi-roam
+disable-model-invocation: true
 description: Build project-specific tools for Pi Roam, Earendil's graphical workspace where people and agents use the same app. Use when creating or changing a Pi Roam plugin or widget, or when turning an app with a built-in chat into a tool beside Pi Roam's chat. Not for extensions to the terminal-based Pi CLI.
 ---
 

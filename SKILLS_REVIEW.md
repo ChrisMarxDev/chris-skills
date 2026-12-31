@@ -36,7 +36,7 @@ System skills and plugin bundles should generally be supplied by their runtime.
 | Skill | Recommendation | Reason / next step |
 |---|---|---|
 | `bottleneck` | Imported | Focused strategic interview; portable Markdown workflow. |
-| `cli-first` | Imported | Reusable tool-selection preference; useful in a cloud environment. |
+| `cli-first` | Removed 2026-12-31 | Agents already prefer CLIs without it. |
 | `code-plan-handoff` | Discuss | Concrete implementation handoff; include the HTML template. |
 | `computer-use-permission` | Adapt | Useful personal policy; decide whether public wording keeps Christopher’s name. |
 | `concept-planning` | Adapt | Remove or isolate AgentShelf-specific defaults; compare overlap with code-plan-handoff. |
@@ -410,7 +410,7 @@ No session records, machine settings or third-party skill files are bundled.
 | Runtime profiling and provider costs | [performance-hunt](.skills/performance-hunt/SKILL.md) |
 | Recurring agent mistakes | [history-to-evals](.skills/history-to-evals/SKILL.md) |
 | Unnecessary code and hidden dependencies | [code-pruning](.skills/code-pruning/SKILL.md) |
-| Issue and pull request cleanup | [backlog-triage](.skills/backlog-triage/SKILL.md) |
+| Issue and pull request cleanup | `backlog-triage` (removed 2026-12-31) |
 | Test value, flakes and timing | Expanded [flow-testing](.skills/flow-testing/SKILL.md) |
 | Pipeline speed and monthly spend | [ci-efficiency](.skills/ci-efficiency/SKILL.md) |
 
@@ -420,9 +420,9 @@ Speedup targets remain hypotheses. Prior work comparing skill variants also
 informed the baseline and counterexample guidance in history-to-evals.
 
 Three additional workflows come from prior project requests. Repeated launch
-and demo handoffs informed [local-preview](.skills/local-preview/SKILL.md).
+and demo handoffs informed `local-preview` (removed 2026-12-31).
 Requests to share behavior across interfaces informed
-[headless-core](.skills/headless-core/SKILL.md). Delayed decisions and control
+`headless-core` (removed 2026-12-31). Delayed decisions and control
 over external actions informed [approval-gates](.skills/approval-gates/SKILL.md).
 
 ## Pi Roam project tools — 2026-12-29
@@ -436,3 +436,10 @@ Building a real project tool with the skill is still pending.
 | Source | Rating |
 |---|---|
 | [Pi Roam documentation](https://github.com/earendil-works/pi/tree/main/apps/roam/docs) | Unrated |
+
+## Called by name, fewer skills — 2026-12-31
+
+Christopher wants skills as specialized input he calls deliberately, kept separate
+rather than merged. All skills in the collection are now manual-only. `cli-first`,
+`local-preview`, `headless-core` and `backlog-triage` were removed because agents
+already work that way without them. They remain in Git history.

@@ -2,3 +2,6 @@ interface:
   display_name: "History to Evals"
   short_description: "Turn recurring agent mistakes into replayable evaluations"
   default_prompt: "Use $history-to-evals to reproduce a recurring failure and compare a skill change."
+
+policy:
+  allow_implicit_invocation: false

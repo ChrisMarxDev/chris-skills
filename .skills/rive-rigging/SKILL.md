@@ -1,5 +1,6 @@
 ---
 name: rive-rigging
+disable-model-invocation: true
 description: Design, build, adapt, and verify dynamic Rive animations, rigged characters, interactive graphics, and runtime-controlled components. Use for Rive authoring, data binding, interchangeable artwork, independent animation layers, or integrating a rig into an app.
 ---
 

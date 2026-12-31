@@ -1,5 +1,6 @@
 ---
 name: ci-efficiency
+disable-model-invocation: true
 description: Analyze slow or expensive continuous integration pipelines, optimize required checks and estimate runner savings.
 ---
 

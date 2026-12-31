@@ -1,5 +1,6 @@
 ---
 name: dependency-comparison
+disable-model-invocation: true
 description: Compare and rank software dependencies when selecting a library, package, framework, or replacement for a project. Use project-specific criteria, current primary evidence, and explicit tradeoffs rather than search visibility or popularity alone.
 ---
 

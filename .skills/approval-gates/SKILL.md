@@ -1,5 +1,6 @@
 ---
 name: approval-gates
+disable-model-invocation: true
 description: Design or audit durable human approvals for agent tools and delayed external actions, including bypass routes, retries and changed payloads.
 ---
 

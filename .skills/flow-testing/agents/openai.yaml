@@ -2,3 +2,6 @@ interface:
   display_name: "Flow Testing"
   short_description: "Test complete journeys with real data and dependencies"
   default_prompt: "Use $flow-testing to audit this suite and identify which user journeys need real end-to-end coverage."
+
+policy:
+  allow_implicit_invocation: false

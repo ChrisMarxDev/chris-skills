@@ -2,3 +2,6 @@ interface:
   display_name: "Performance Hunt"
   short_description: "Measure runtime bottlenecks and operating costs"
   default_prompt: "Use $performance-hunt to find the biggest measurable speed or cost win in this app."
+
+policy:
+  allow_implicit_invocation: false

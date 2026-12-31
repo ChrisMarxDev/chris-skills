@@ -1,5 +1,6 @@
 ---
 name: minimalism
+disable-model-invocation: true
 description: Keep product features and UI within explicitly agreed scope when planning, implementing, or reviewing changes. Discuss implied features and UI consequences with the user before implementing them.
 ---
 
