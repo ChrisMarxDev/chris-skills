@@ -64,3 +64,26 @@ Christopher supplies a score. Ratings are Christopher’s personal scores out of
 | Fireworks AI | Unrated |
 | Jev by TypeSafe | Unrated |
 | Pi | Unrated |
+
+## Testing and verification
+
+- [Verification checklist for agent-written code](https://x.com/bholmesdev/status/2138414486814089223)
+  — Ben Holmes (Warp) on what to improve before relying less on line-by-line
+  review: a lean test suite, fast checks, a QA agent, and tools that search for
+  cases nobody thought of. For the first two, start with
+  [flow-testing](.skills/flow-testing/SKILL.md) and
+  [ci-efficiency](.skills/ci-efficiency/SKILL.md). Tools and skills it names:
+  - [`tdd`](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd)
+    — Matt Pocock’s skill on what makes a test worth keeping.
+  - [fast-check](https://fast-check.dev/) and
+    [Go fuzzing](https://go.dev/doc/security/fuzz/) — Generate many inputs to find
+    ones that break a stated rule. Suits parsers, calculations and permissions.
+  - [TLA+](https://lamport.azurewebsites.net/tla/tla.html) — Checks a model of a
+    concurrent system for race conditions. It checks the model, not the code, so
+    reserve it for critical backends.
+
+### Ratings
+
+| Source | Rating |
+|---|---|
+| Verification checklist for agent-written code | Unrated |

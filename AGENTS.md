@@ -23,6 +23,20 @@ credentials, agent session history, and machine configuration are outside this p
 - For documentation changes, check links and `git diff --check`. For imported
   scripts, run relevant existing checks without executing live service actions.
 
+## Adding skills and commands
+
+Be very critical of new skills and commands. The default answer is not to add one.
+Create one only when both are true:
+
+- It teaches something non-obvious that a capable agent would otherwise get wrong
+  or not know.
+- It can be written up concisely.
+
+Check the existing collection first and prefer improving a skill that already
+covers the topic. An interesting link, tool or article belongs in `resources.md`,
+`external-tools.md` or `external-skills.md`; it is not a reason to write a skill.
+When you decide against a skill, say so briefly and why.
+
 ## Source ratings
 
 Maintain a small ratings matrix for all curated sources, including design sources,
